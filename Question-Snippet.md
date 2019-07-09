@@ -12,3 +12,4 @@
 11. B树和B+树
 12. bigtable
 13. map reduce
+14. 等概率随机数问题
