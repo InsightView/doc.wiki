@@ -7,7 +7,8 @@
 7. 一个程序应该写成多线程好还是多进程好？多线程好。 https://blog.csdn.net/linraise/article/details/12979473
 8. 进程同步？ 线程同步？
 9. https和http
-10. rpc vs tcp
+10. rpc vs tcp 
+  + tcp vs http https://www.extrahop.com/company/blog/2018/tcp-vs-http-differences-explained/
 11. B树和B+树
 12. bigtable
 13. map reduce
